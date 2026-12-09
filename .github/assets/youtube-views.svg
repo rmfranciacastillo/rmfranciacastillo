@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-    width="152"
+    width="162"
     height="24"
-    viewBox="0 0 152 24"
+    viewBox="0 0 162 24"
     role="img"
-    aria-label="YouTube views: 22K">
-  <title>YouTube views: 22K</title>
+    aria-label="YouTube views: 22.1K">
+  <title>YouTube views: 22.1K</title>
   <rect width="108" height="24" rx="4"
         fill="#1e293b"/>
-  <rect x="108" width="44" height="24"
+  <rect x="108" width="54" height="24"
         rx="4" fill="#0891b2"/>
   <rect x="104" width="8" height="24"
         fill="#0891b2"/>
@@ -18,9 +18,9 @@
     <text x="54.0"
           y="16"
           dominant-baseline="middle">YouTube views</text>
-    <text x="130.0"
+    <text x="135.0"
           y="16"
           dominant-baseline="middle"
-          font-weight="bold">22K</text>
+          font-weight="bold">22.1K</text>
   </g>
 </svg>
